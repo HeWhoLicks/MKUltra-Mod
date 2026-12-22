@@ -1,0 +1,24 @@
+# Build outputs (don't commit compiled binaries to git)
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# Visual Studio / Rider / VS Code clutter
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# BepInEx logs & local config
+LogOutput.log
+*.cfg
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+Directory.Build.props
